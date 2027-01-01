@@ -1,0 +1,15 @@
+[package]
+name = "pal_sim"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+glam.workspace = true
+rayon.workspace = true
+pal_core.workspace = true
+pal_build.workspace = true
+pal_move.workspace = true
+
+[dev-dependencies]
+# the tests stand on the whole island, see pal_world::proxy::fill
+pal_world = { workspace = true, features = ["props"] }
